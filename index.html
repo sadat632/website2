@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAKAIRE SADATI IMMIGRATION | Visa Advisory, Work Permits & Relocation Services</title>
+    <style>
+        /* =========================================
+           CSS STYLING (CORPORATE IMMIGRATION THEME)
+           ========================================= */
+        :root {
+            --navy-deep: #0b1f3a;
+            --navy-mid: #16335b;
+            --gold: #c89d46;
+            --gold-hover: #b38834;
+            --sky-tint: #f0f4f8;
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+            --white: #ffffff;
+            --border: #dbe3ec;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--sky-tint);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Top Advisory Ribbon */
+        .top-strip {
+            background-color: #071426;
+            color: #cbd5e1;
+            padding: 8px 6%;
+            font-size: 0.85rem;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            border-bottom: 1px solid #1e3a5f;
+        }
+
+        .top-strip strong {
+            color: var(--gold);
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--navy-deep);
+            color: var(--white);
+            padding: 16px 6%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.4rem;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 24px;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        .btn-gold {
+            background-color: var(--gold);
+            color: #0b1f3a;
+            padding: 10px 22px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+            display: inline-block;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .btn-gold:hover {
+            background-color: var(--gold-hover);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section with Procedural Canvas Artwork */
+        .hero {
+            position: relative;
+            height: 490px;
+            display: flex;
+            align-items: center;
+            padding: 0 8%;
+            color: var(--white);
+            overflow: hidden;
+        }
+
+        #immigrationCanvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .hero-card {
+            position: relative;
+            z-index: 2;
+            max-width: 650px;
+            background: rgba(11, 31, 58, 0.88);
+            padding: 36px;
+            border-radius: 8px;
+            border-left: 6px solid var(--gold);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+        }
+
+        .hero-card .badge {
+            display: inline-block;
+            background: rgba(200, 157, 70, 0.2);
+            color: var(--gold);
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .hero-card h1 {
+            font-size: 2.4rem;
+            line-height: 1.2;
+            margin-bottom: 14px;
+        }
+
+        .hero-card p {
+            color: #cbd5e1;
+            font-size: 1.03rem;
+            margin-bottom: 24px;
+        }
+
+        /* Sections */
+        section {
+            padding: 65px 8%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 42px;
+        }
+
+        .section-header h2 {
+            font-size: 2.05rem;
+            color: var(--navy-deep);
+            margin-bottom: 8px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        /* Services Grid with Custom SVG Icons */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 26px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold);
+        }
+
+        .service-card svg {
+            width: 64px;
+            height: 64px;
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 16px;
+        }
+
+        .service-card h3 {
+            color: var(--navy-deep);
+            margin-bottom: 10px;
+            font-size: 1.18rem;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.94rem;
+        }
+
+        /* Interactive Visa & Document Checklist Tool */
+        .checker-section {
+            background-color: var(--navy-mid);
+            color: var(--white);
+        }
+
+        .checker-section .section-header h2 {
+            color: var(--white);
+        }
+
+        .checker-section .section-header p {
+            color: #cbd5e1;
+        }
+
+        .checker-box {
+            max-width: 740px;
+            margin: 0 auto;
+            background: var(--navy-deep);
+            padding: 34px;
+            border-radius: 8px;
+            border: 1px solid #2b4c7e;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #e2e8f0;
+        }
+
+        .form-group select, .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 11px;
+            border-radius: 5px;
+            border: 1px solid #3b5984;
+            background: #16335b;
+            color: var(--white);
+            font-size: 0.95rem;
+        }
+
+        .checklist-result {
+            margin-top: 20px;
+            padding: 18px;
+            background: rgba(200, 157, 70, 0.14);
+            border-left: 4px solid var(--gold);
+            border-radius: 4px;
+            display: none;
+        }
+
+        .checklist-result ul {
+            margin-left: 20px;
+            margin-top: 8px;
+            color: #f1f5f9;
+        }
+
+        /* Office Location, Contact & Consultation Booking */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.05fr 1fr;
+            gap: 32px;
+            align-items: start;
+        }
+
+        .office-card, .consult-card {
+            background: var(--white);
+            padding: 34px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .info-row {
+            display: flex;
+            gap: 14px;
+            margin-bottom: 20px;
+            align-items: flex-start;
+        }
+
+        .info-badge {
+            background: var(--navy-deep);
+            color: var(--gold);
+            min-width: 44px;
+            height: 44px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+
+        .info-row h4 {
+            color: var(--navy-deep);
+            margin-bottom: 3px;
+        }
+
+        .info-row p {
+            color: var(--text-muted);
+            font-size: 0.94rem;
+        }
+
+        .consult-card .form-group label {
+            color: var(--text-dark);
+        }
+
+        .consult-card .form-group input,
+        .consult-card .form-group select,
+        .consult-card .form-group textarea {
+            background: #f8fafc;
+            color: var(--text-dark);
+            border: 1px solid #cbd5e1;
+        }
+
+        footer {
+            background-color: #071426;
+            color: #94a3b8;
+            text-align: center;
+            padding: 26px 5%;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 850px) {
+            nav ul { display: none; }
+            .contact-grid, .form-row { grid-template-columns: 1fr; }
+            .hero-card h1 { font-size: 1.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP CONTACT BAR -->
+    <div class="top-strip">
+        <div><strong>Kakaire Sadati Immigration Advisory Desk:</strong> +256 708 055 929 / +256 704 610 340</div>
+        <div><strong>Office Venue:</strong> Suite 204, Nile Business Plaza, Main Street, Jinja</div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="logo">
+            <!-- Inline SVG Globe & Passport Emblem -->
+            <svg width="36" height="36" viewBox="0 0 64 64">
+                <circle cx="32" cy="32" r="27" fill="#16335b" stroke="#c89d46" stroke-width="3"/>
+                <ellipse cx="32" cy="32" rx="13" ry="27" fill="none" stroke="#c89d46" stroke-width="2"/>
+                <line x1="5" y1="32" x2="59" y2="32" stroke="#c89d46" stroke-width="2"/>
+                <path d="M18 22 L46 22 M18 42 L46 42" stroke="#ffffff" stroke-width="1.5" opacity="0.7"/>
+            </svg>
+            <div>SADATI <span>IMMIGRATION</span></div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#checker">Document Checklist</a></li>
+                <li><a href="#contact">Office & Consultation</a></li>
+            </ul>
+        </nav>
+        <a href="#contact" class="btn-gold">Book Consultation</a>
+    </header>
+
+    <!-- HERO SECTION WITH JAVASCRIPT CANVAS GLOBE & PASSPORT ARTWORK -->
+    <section class="hero" id="home">
+        <canvas id="immigrationCanvas"></canvas>
+        <div class="hero-card">
+            <span class="badge">Trusted Visa, Permit & Mobility Consultants</span>
+            <h1>Seamless Visa Processing, Work Permits & Global Relocation</h1>
+            <p>At <strong>Kakaire Sadati Immigration</strong>, we guide individuals, students, families, and corporate teams through accurate visa applications, residency permits, and passport documentation.</p>
+            <a href="#checker" class="btn-gold">Check Visa Requirements</a>
+        </div>
+    </section>
+
+    <!-- IMMIGRATION SERVICES WITH CODE-GENERATED SVG GRAPHICS -->
+    <section id="services">
+        <div class="section-header">
+            <h2>Our Immigration & Visa Services</h2>
+            <p>End-to-end documentation review, application filing, and compliance guidance</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Service 1: Work Permits -->
+            <div class="service-card">
+                <svg viewBox="0 0 64 64">
+                    <rect x="14" y="10" width="36" height="44" rx="4" fill="#0b1f3a"/>
+                    <circle cx="32" cy="28" r="9" fill="none" stroke="#c89d46" stroke-width="2.5"/>
+                    <line x1="22" y1="44" x2="42" y2="44" stroke="#ffffff" stroke-width="3"/>
+                </svg>
+                <h3>Work Permits & Special Passes</h3>
+                <p>Complete filing for investor permits, expatriate employment passes, NGO volunteer permits, and timely renewals.</p>
+            </div>
+
+            <!-- Service 2: Student Visas -->
+            <div class="service-card">
+                <svg viewBox="0 0 64 64">
+                    <polygon points="32,12 56,23 32,34 8,23" fill="#0b1f3a"/>
+                    <path d="M18 29 V41 C18 46, 46 46, 46 41 V29" fill="none" stroke="#c89d46" stroke-width="3.5"/>
+                    <line x1="54" y1="24" x2="54" y2="40" stroke="#c89d46" stroke-width="2.5"/>
+                </svg>
+                <h3>Student & Study Visas</h3>
+                <p>University admission verification, financial sponsorship structuring, and study permit applications for international students.</p>
+            </div>
+
+            <!-- Service 3: Tourist & Business Visas -->
+            <div class="service-card">
+                <svg viewBox="0 0 64 64">
+                    <path d="M10 38 L54 22 L38 46 L32 36 Z" fill="#0b1f3a" stroke="#c89d46" stroke-width="2"/>
+                    <circle cx="20" cy="48" r="4" fill="#c89d46"/>
+                </svg>
+                <h3>Tourist, Visitor & Business Visas</h3>
+                <p>Single-entry, multiple-entry, and East African Tourist Visa processing, itinerary preparation, and embassy interview prep.</p>
+            </div>
+
+            <!-- Service 4: Permanent Residency & Citizenship -->
+            <div class="service-card">
+                <svg viewBox="0 0 64 64">
+                    <path d="M32 10 L50 18 V34 C50 45, 32 54, 32 54 C32 54, 14 45, 14 34 V18 Z" fill="#0b1f3a" stroke="#c89d46" stroke-width="3"/>
+                    <polyline points="24,32 30,38 42,26" fill="none" stroke="#c89d46" stroke-width="3.5" stroke-linecap="round"/>
+                </svg>
+                <h3>Residency & Citizenship</h3>
+                <p>Certificates of Residence, dependent passes for spouses and children, dual citizenship registration, and document legalization.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE VISA DOCUMENT CHECKLIST GENERATOR -->
+    <section class="checker-section" id="checker">
+        <div class="section-header">
+            <h2>Instant Visa Document Checklist</h2>
+            <p>Select your application category to view the primary documents required before booking</p>
+        </div>
+
+        <div class="checker-box">
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Application Type</label>
+                    <select id="visaCategory">
+                        <option value="work">Work Permit / Employment Pass</option>
+                        <option value="student">International Student Visa</option>
+                        <option value="tourist">Tourist / Business Visitor Visa</option>
+                        <option value="dependent">Dependent / Family Pass</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Destination / Region</label>
+                    <select id="regionSelect">
+                        <option>Uganda / East Africa Inbound</option>
+                        <option>United Kingdom & Europe (Schengen)</option>
+                        <option>United States & Canada</option>
+                        <option>UAE / Middle East</option>
+                    </select>
+                </div>
+            </div>
+            <button class="btn-gold" onclick="generateChecklist()">View Required Documents</button>
+
+            <div class="checklist-result" id="checklistOutput"></div>
+        </div>
+    </section>
+
+    <!-- OFFICE VENUE, CONTACT & CONSULTATION BOOKING -->
+    <section id="contact">
+        <div class="section-header">
+            <h2>Kakaire Sadati Immigration Office & Consultation</h2>
+            <p>Visit our advisory offices or schedule a confidential assessment with an immigration consultant</p>
+        </div>
+
+        <div class="contact-grid">
+            <!-- Left Column: Office Venue & Contact -->
+            <div class="office-card">
+                <h3 style="color: var(--navy-deep); margin-bottom: 20px; font-size: 1.35rem;">Office Venue & Direct Contacts</h3>
+
+                <div class="info-row">
+                    <div class="info-badge">LOC</div>
+                    <div>
+                        <h4>Office Address</h4>
+                        <p>Suite 204, 2nd Floor, Nile Business Plaza, Main Street, Jinja, Eastern Region, Uganda.</p>
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <div class="info-badge">VEN</div>
+                    <div>
+                        <h4>Consultation Venue</h4>
+                        <p>Private Document Review Rooms, Biometric & Online Portal Filing Desk, and Corporate Client Lounge.</p>
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <div class="info-badge">TEL</div>
+                    <div>
+                        <h4>Phone, WhatsApp & Email</h4>
+                        <p><strong>Advisory Line:</strong> +256 772 610 340<br>
+                           <strong>WhatsApp Desk:</strong> +256 708 055 929<br>
+                           <strong>Email:</strong> info@sadatiimmigration.co.ug</p>
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <div class="info-badge">HRS</div>
+                    <div>
+                        <h4>Office Hours</h4>
+                        <p>Monday – Friday: 8:00 AM – 5:30 PM<br>
+                           Saturday: 9:00 AM – 2:00 PM (By Appointment)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Consultation Form -->
+            <div class="consult-card">
+                <h3 style="color: var(--navy-deep); margin-bottom: 8px; font-size: 1.35rem;">Request a Consultation</h3>
+                <p style="color: var(--text-muted); margin-bottom: 20px; font-size: 0.94rem;">Submit your details and a Kakaire Sadati Immigration advisor will contact you.</p>
+
+                <form onsubmit="submitConsultation(event)">
+                    <div class="form-group" style="margin-bottom: 14px;">
+                        <label>Applicant Full Name</label>
+                        <input type="text" id="appName" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group" style="margin-bottom: 14px;">
+                        <label>Phone / WhatsApp Number</label>
+                        <input type="tel" id="appPhone" required placeholder="+256 708 055 929">
+                    </div>
+                    <div class="form-group" style="margin-bottom: 14px;">
+                        <label>Service Needed</label>
+                        <select id="appService">
+                            <option>Work Permit / Special Pass</option>
+                            <option>Student Visa Application</option>
+                            <option>Tourist / Business Visa</option>
+                            <option>Residency / Dependent Pass</option>
+                        </select>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 14px;">
+                        <label>Preferred Consultation Date</label>
+                        <input type="date" id="appDate" required>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 16px;">
+                        <label>Brief Case Summary</label>
+                        <textarea rows="3" id="appNotes" placeholder="Share your nationality, destination country, or permit renewal timeline..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-gold" style="width: 100%; text-align: center;">Schedule Consultation</button>
+                    <p id="consultFeedback" style="margin-top: 14px; color: #0f766e; font-weight: 700;"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; DIT/26D/U/A0882 2026 SADATI IMMIGRATION SERVICES LTD. All Rights Reserved. | Suite 204, Nile Business Plaza, Jinja • Tel: +256 772 610 340</p>
+    </footer>
+
+    <!-- =========================================
+         JAVASCRIPT: PROCEDURAL GLOBE/PASSPORT ART & INTERACTIVITY
+         ========================================= -->
+    <script>
+        // 1. PROCEDURALLY DRAW GLOBE, FLIGHT PATHS & PASSPORT GRAPHIC ON CANVAS
+        function drawImmigrationHero() {
+            const canvas = document.getElementById('immigrationCanvas');
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = 490;
+            const w = canvas.width;
+            const h = canvas.height;
+
+            // Deep Navy Background Gradient
+            const bgGrad = ctx.createLinearGradient(0, 0, w, h);
+            bgGrad.addColorStop(0, '#071426');
+            bgGrad.addColorStop(0.55, '#0b1f3a');
+            bgGrad.addColorStop(1, '#16335b');
+            ctx.fillStyle = bgGrad;
+            ctx.fillRect(0, 0, w, h);
+
+            // Stylized Global Wireframe & Flight Arcs on Right Side
+            const gx = w > 760 ? w * 0.74 : w * 0.5;
+            const gy = h * 0.5;
+            const radius = 155;
+
+            ctx.strokeStyle = 'rgba(200, 157, 70, 0.28)';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.arc(gx, gy, radius, 0, Math.PI * 2);
+            ctx.stroke();
+
+            // Longitude & Latitude Rings
+            for (let rx = 45; rx <= 125; rx += 40) {
+                ctx.beginPath();
+                ctx.ellipse(gx, gy, rx, radius, 0, 0, Math.PI * 2);
+                ctx.stroke();
+            }
+            for (let ry = -90; ry <= 90; ry += 45) {
+                const chord = Math.sqrt(Math.max(0, radius * radius - ry * ry));
+                ctx.beginPath();
+                ctx.moveTo(gx - chord, gy + ry);
+                ctx.lineTo(gx + chord, gy + ry);
+                ctx.stroke();
+            }
+
+            // Dotted Flight Route Arc
+            ctx.setLineDash([6, 6]);
+            ctx.strokeStyle = '#c89d46';
+            ctx.lineWidth = 2.5;
+            ctx.beginPath();
+            ctx.arc(gx, gy + 20, radius + 30, Math.PI * 1.15, Math.PI * 1.85);
+            ctx.stroke();
+            ctx.setLineDash([]);
+
+            // Stylized Passport Booklet Emblem
+            if (w > 760) {
+                const px = gx - 55;
+                const py = gy - 65;
+                ctx.fillStyle = '#102a4c';
+                ctx.strokeStyle = '#c89d46';
+                ctx.lineWidth = 3;
+                ctx.fillRect(px, py, 110, 145);
+                ctx.strokeRect(px, py, 110, 145);
+
+                ctx.fillStyle = '#c89d46';
+                ctx.font = 'bold 12px Segoe UI';
+                ctx.textAlign = 'center';
+                ctx.fillText('PASSPORT', px + 55, py + 32);
+
+                ctx.beginPath();
+                ctx.arc(px + 55, py + 74, 22, 0, Math.PI * 2);
+                ctx.stroke();
+
+                ctx.fillRect(px + 38, py + 112, 34, 14);
+            }
+        }
+
+        window.addEventListener('load', drawImmigrationHero);
+        window.addEventListener('resize', drawImmigrationHero);
+
+        // 2. DOCUMENT CHECKLIST GENERATOR
+        function generateChecklist() {
+            const category = document.getElementById('visaCategory').value;
+            const region = document.getElementById('regionSelect').value;
+            const output = document.getElementById('checklistOutput');
+
+            const docsByCategory = {
+                work: [
+                    "Valid Passport (minimum 6 months validity remaining)",
+                    "Signed Employment Contract & Company Cover Letter",
+                    "Certified Academic & Professional Certificates",
+                    "Interpol / Police Clearance Certificate from home country",
+                    "2 Recent Passport-Size Photographs (white background)"
+                ],
+                student: [
+                    "Valid Passport & 2 Passport-Size Photographs",
+                    "Official Admission / Acceptance Letter from Institution",
+                    "Academic Transcripts & Previous Certificates",
+                    "Proof of Tuition Payment & Financial Sponsorship Bank Statements",
+                    "Medical Fitness / Yellow Fever Vaccination Certificate"
+                ],
+                tourist: [
+                    "Valid Passport with at least 2 blank visa pages",
+                    "Confirmed Return Flight Itinerary & Hotel Reservation",
+                    "Recent 3-Month Personal or Sponsor Bank Statement",
+                    "Invitation Letter (for business or family visits)",
+                    "Yellow Fever Vaccination Certificate"
+                ],
+                dependent: [
+                    "Applicant's Valid Passport & Passport Photos",
+                    "Certified Marriage Certificate (for spouse) or Birth Certificate (for child)",
+                    "Copy of Principal Sponsor's Valid Work Permit / Residency",
+                    "Sponsor's Undertaking Letter & Proof of Accommodation"
+                ]
+            };
+
+            const items = docsByCategory[category]
+                .map(item => `<li>${item}</li>`)
+                .join('');
+
+            output.style.display = 'block';
+            output.innerHTML = `
+                <strong>Required Checklist for ${region}:</strong>
+                <ul>${items}</ul>
+            `;
+        }
+
+        // 3. CONSULTATION BOOKING HANDLER
+        function submitConsultation(event) {
+            event.preventDefault();
+            const name = document.getElementById('appName').value;
+            const service = document.getElementById('appService').value;
+            const date = document.getElementById('appDate').value;
+
+            document.getElementById('consultFeedback').innerText =
+                `Appointment Logged! Thank you, ${name}. DIT/26D/U/A0882 A Sadati Immigration consultant has reserved your ${service} review on ${date}.`;
+        }
+    </script>
+</body>
+</html>
